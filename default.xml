@@ -10,7 +10,7 @@
   <default remote="aosp" revision="android15-release" sync-j="4" />
 
   <!-- droidless custom / modified repositories -->
-  <project path="device/droidless/emu64x"      name="android_device_droidless_emu64x" remote="droidless" revision="droidless-15" />
+  <project path="device/droidless"             name="android_device_droidless_emu64x" remote="droidless" revision="droidless-15" />
   <project path="vendor/droidless"             name="android_vendor_droidless"        remote="droidless" revision="droidless-15" />
   <project path="frameworks/base"              name="android_frameworks_base"         remote="droidless" revision="droidless-15" />
   <project path="packages/apps/Settings"       name="android_packages_apps_Settings" remote="droidless" revision="droidless-15" />
