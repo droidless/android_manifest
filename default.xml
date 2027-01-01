@@ -1456,6 +1456,6 @@
   <project name="trusty/vendor/google/aosp" revision="adbd0c2fc4af3914beff40ea43406d6c8efce822" upstream="android15-release" dest-branch="android15-release" groups="trusty">
     <copyfile src="lk_inc.mk" dest="lk_inc.mk" />
   </project>
-  <project path="device/droidless" name="android_device_droidless_emu64x" remote="droidless" revision="6ed5b4b86e8deb5b6ae700420e8de1089c26467c" upstream="refs/heads/droidless-15" dest-branch="droidless-15" />
+  <project path="device/droidless" name="android_device_droidless_emu64x" remote="droidless" revision="1b76dee8bb5855cf569855bf93d39165be76eecf" upstream="refs/heads/droidless-15" dest-branch="droidless-15" />
   <project path="vendor/droidless" name="android_vendor_droidless" remote="droidless" revision="7a45680d8b1c5736d7673b7e0673fa85b67869d0" upstream="refs/heads/droidless-15" dest-branch="droidless-15" />
 </manifest>
